@@ -400,6 +400,11 @@ export const Concerts: FullData = {
 export const Corporate: FullData = {
   shorts: [
     {
+      id: 'Fcstxs8znkE',
+      type: 'short',
+      title: 'The Truth Summit by Chekkit Technologies | Event Highlights',
+    },
+    {
       id: 'FX4jUtR15KI',
       type: 'short',
       title:
@@ -526,6 +531,21 @@ export const Corporate: FullData = {
 
 export const Proposals: FullData = {
   shorts: [
+    {
+      id: 'UlEr_T7gyi0',
+      type: 'short',
+      title: 'Funmi & Chidi’s Intertribal Pre-Wedding Film | Part 3 of 3',
+    },
+    {
+      id: 'F37gdUvWIxQ',
+      type: 'short',
+      title: 'Funmi & Chidi’s Intertribal Pre-Wedding Film | Part 2 of 3',
+    },
+    {
+      id: 'fJChePgJDKg',
+      type: 'short',
+      title: 'Funmi & Chidi’s Intertribal Pre-Wedding Film | Part 1 of 3',
+    },
     {
       id: 'V6D2gow4_no',
       type: 'short',
