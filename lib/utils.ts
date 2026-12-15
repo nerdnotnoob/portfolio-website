@@ -102,3 +102,17 @@ export function formatDate(isoString: string): string {
     day: 'numeric',
   });
 }
+
+// lib/cloudinaryLoader.ts
+export default function cloudinaryLoader({
+  src,
+  width,
+  quality,
+}: {
+  src: string;
+  width: number;
+  quality?: number;
+}) {
+  // src = path after /upload/, e.g. "v1755636512/Olanike_x_Ayokunle_13_biesux.jpg"
+  return `https://res.cloudinary.com/dyx1sh27d/image/upload/f_auto,q_${quality || 'auto'},w_${width}/${src}`;
+}

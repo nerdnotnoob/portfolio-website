@@ -147,6 +147,11 @@ export const RealEstate: FullData = {
 export const Concerts: FullData = {
   shorts: [
     {
+      id: 'Fcstxs8znkE',
+      type: 'short',
+      title: 'The Truth Summit by Chekkit Technologies | Event Highlights',
+    },
+    {
       id: '3VBOA--zJYQ',
       type: 'short',
       title:
